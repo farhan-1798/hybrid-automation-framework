@@ -1,0 +1,1541 @@
+[INFO] Connecting to Appium server for Android (No web browser launched)...
+2026-12-02T19:15:41.782Z INFO webdriver: Initiate new session using the WebDriver protocol
+2026-12-02T19:15:41.783Z INFO @wdio/utils: Connecting to existing driver at http://127.0.0.1:4723/
+2026-12-02T19:15:41.785Z INFO webdriver: [POST] http://127.0.0.1:4723/session
+2026-12-02T19:16:11.973Z INFO webdriver: COMMAND findElements("accessibility id", "open menu")
+2026-12-02T19:16:11.974Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:11.974Z INFO webdriver: DATA { using: 'accessibility id', value: 'open menu' }
+2026-12-02T19:16:12.963Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000024',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000024'
+  }
+]
+2026-12-02T19:16:12.972Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff00000024")
+2026-12-02T19:16:12.976Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000024/displayed
+2026-12-02T19:16:12.993Z INFO webdriver: RESULT true
+2026-12-02T19:16:12.994Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff00000024")
+2026-12-02T19:16:12.994Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000024/click
+2026-12-02T19:16:13.078Z INFO webdriver: RESULT null
+2026-12-02T19:16:13.080Z INFO webdriver: COMMAND findElements("accessibility id", "menu item log in")
+2026-12-02T19:16:13.080Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:13.080Z INFO webdriver: DATA { using: 'accessibility id', value: 'menu item log in' }
+2026-12-02T19:16:14.257Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff000000a2',
+    ELEMENT: '00000000-0000-0009-ffff-ffff000000a2'
+  }
+]
+2026-12-02T19:16:14.267Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff000000a2")
+2026-12-02T19:16:14.267Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000a2/displayed
+2026-12-02T19:16:14.672Z INFO webdriver: RESULT true
+2026-12-02T19:16:14.673Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff000000a2")
+2026-12-02T19:16:14.673Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000a2/click
+2026-12-02T19:16:14.742Z INFO webdriver: RESULT null
+2026-12-02T19:16:14.743Z INFO webdriver: COMMAND findElements("accessibility id", "Username input field")
+2026-12-02T19:16:14.743Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:14.743Z INFO webdriver: DATA { using: 'accessibility id', value: 'Username input field' }
+2026-12-02T19:16:14.813Z INFO webdriver: RESULT []
+2026-12-02T19:16:14.819Z INFO webdriver: COMMAND findElements("accessibility id", "Username input field")
+2026-12-02T19:16:14.820Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:14.820Z INFO webdriver: DATA { using: 'accessibility id', value: 'Username input field' }
+2026-12-02T19:16:16.011Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff000000c2',
+    ELEMENT: '00000000-0000-0009-ffff-ffff000000c2'
+  }
+]
+2026-12-02T19:16:16.016Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff000000c2")
+2026-12-02T19:16:16.017Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c2/displayed
+2026-12-02T19:16:16.613Z INFO webdriver: RESULT true
+2026-12-02T19:16:16.615Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff000000c2")
+2026-12-02T19:16:16.615Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c2/clear
+2026-12-02T19:16:16.731Z INFO webdriver: RESULT null
+2026-12-02T19:16:16.732Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff000000c2", "bob@example.com")
+2026-12-02T19:16:16.732Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c2/value
+2026-12-02T19:16:16.732Z INFO webdriver: DATA { text: 'bob@example.com' }
+2026-12-02T19:16:17.247Z INFO webdriver: RESULT null
+2026-12-02T19:16:17.248Z INFO webdriver: COMMAND findElements("accessibility id", "Password input field")
+2026-12-02T19:16:17.248Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:17.248Z INFO webdriver: DATA { using: 'accessibility id', value: 'Password input field' }
+2026-12-02T19:16:17.844Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff000000c5',
+    ELEMENT: '00000000-0000-0009-ffff-ffff000000c5'
+  }
+]
+2026-12-02T19:16:17.847Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff000000c5")
+2026-12-02T19:16:17.847Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c5/clear
+2026-12-02T19:16:17.867Z INFO webdriver: RESULT null
+2026-12-02T19:16:17.868Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff000000c5", "<Screenshot[base64]>")
+2026-12-02T19:16:17.868Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c5/value
+2026-12-02T19:16:17.868Z INFO webdriver: DATA { text: '10203040' }
+2026-12-02T19:16:17.916Z INFO webdriver: RESULT null
+2026-12-02T19:16:17.916Z INFO webdriver: COMMAND findElements("accessibility id", "Login button")
+2026-12-02T19:16:17.916Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:17.916Z INFO webdriver: DATA { using: 'accessibility id', value: 'Login button' }
+2026-12-02T19:16:17.968Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff000000c8',
+    ELEMENT: '00000000-0000-0009-ffff-ffff000000c8'
+  }
+]
+2026-12-02T19:16:17.972Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff000000c8")
+2026-12-02T19:16:17.972Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000c8/click
+2026-12-02T19:16:18.580Z INFO webdriver: RESULT null
+2026-12-02T19:16:18.581Z INFO webdriver: COMMAND findElements("accessibility id", "cart badge")
+2026-12-02T19:16:18.581Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:18.581Z INFO webdriver: DATA { using: 'accessibility id', value: 'cart badge' }
+2026-12-02T19:16:18.609Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff000000d8',
+    ELEMENT: '00000000-0000-0009-ffff-ffff000000d8'
+  }
+]
+2026-12-02T19:16:18.612Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff000000d8")
+2026-12-02T19:16:18.613Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff000000d8/displayed
+2026-12-02T19:16:18.621Z INFO webdriver: RESULT true
+2026-12-02T19:16:18.626Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Sauce Labs Backpack")")
+2026-12-02T19:16:18.626Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:18.626Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Sauce Labs Backpack")'
+}
+2026-12-02T19:16:18.648Z INFO webdriver: RESULT []
+2026-12-02T19:16:18.651Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Sauce Labs Backpack")")
+2026-12-02T19:16:18.652Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:18.652Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Sauce Labs Backpack")'
+}
+2026-12-02T19:16:18.665Z INFO webdriver: RESULT []
+2026-12-02T19:16:18.753Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Sauce Labs Backpack")")
+2026-12-02T19:16:18.753Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:18.754Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Sauce Labs Backpack")'
+}
+2026-12-02T19:16:19.291Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000037',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000037'
+  }
+]
+2026-12-02T19:16:19.294Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff00000037")
+2026-12-02T19:16:19.294Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000037/displayed
+2026-12-02T19:16:19.308Z INFO webdriver: RESULT true
+2026-12-02T19:16:19.309Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff00000037")
+2026-12-02T19:16:19.309Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000037/click
+2026-12-02T19:16:19.355Z INFO webdriver: RESULT null
+2026-12-02T19:16:19.356Z INFO webdriver: COMMAND findElements("accessibility id", "Add To Cart button")
+2026-12-02T19:16:19.356Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:19.356Z INFO webdriver: DATA { using: 'accessibility id', value: 'Add To Cart button' }
+2026-12-02T19:16:20.003Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000128',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000128'
+  }
+]
+2026-12-02T19:16:20.009Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff00000128")
+2026-12-02T19:16:20.009Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000128/displayed
+2026-12-02T19:16:20.440Z INFO webdriver: RESULT true
+2026-12-02T19:16:20.440Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff00000128")
+2026-12-02T19:16:20.441Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000128/click
+2026-12-02T19:16:20.506Z INFO webdriver: RESULT null
+2026-12-02T19:16:20.507Z INFO webdriver: COMMAND findElements("accessibility id", "cart badge")
+2026-12-02T19:16:20.507Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:20.507Z INFO webdriver: DATA { using: 'accessibility id', value: 'cart badge' }
+2026-12-02T19:16:20.555Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000133',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000133'
+  }
+]
+2026-12-02T19:16:20.558Z INFO webdriver: COMMAND findElementsFromElement("00000000-0000-0009-ffff-ffff00000133", "class name", "android.widget.TextView")
+2026-12-02T19:16:20.558Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/elements
+2026-12-02T19:16:20.558Z INFO webdriver: DATA { using: 'class name', value: 'android.widget.TextView' }
+2026-12-02T19:16:20.569Z INFO webdriver: RESULT []
+2026-12-02T19:16:20.574Z INFO webdriver: COMMAND findElementsFromElement("00000000-0000-0009-ffff-ffff00000133", "class name", "android.widget.TextView")
+2026-12-02T19:16:20.575Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/elements
+2026-12-02T19:16:20.575Z INFO webdriver: DATA { using: 'class name', value: 'android.widget.TextView' }
+2026-12-02T19:16:21.350Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000135',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000135'
+  }
+]
+2026-12-02T19:16:21.364Z INFO webdriver: COMMAND findElementsFromElement("00000000-0000-0009-ffff-ffff00000133", "class name", "android.widget.TextView")
+2026-12-02T19:16:21.364Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/elements
+2026-12-02T19:16:21.365Z INFO webdriver: DATA { using: 'class name', value: 'android.widget.TextView' }
+2026-12-02T19:16:21.381Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000135',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000135'
+  }
+]
+2026-12-02T19:16:21.383Z INFO webdriver: COMMAND findElementsFromElement("00000000-0000-0009-ffff-ffff00000133", "class name", "android.widget.TextView")
+2026-12-02T19:16:21.384Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/elements
+2026-12-02T19:16:21.384Z INFO webdriver: DATA { using: 'class name', value: 'android.widget.TextView' }
+2026-12-02T19:16:21.410Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000135',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000135'
+  }
+]
+2026-12-02T19:16:21.413Z INFO webdriver: COMMAND findElementsFromElement("00000000-0000-0009-ffff-ffff00000133", "class name", "android.widget.TextView")
+2026-12-02T19:16:21.414Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/elements
+2026-12-02T19:16:21.414Z INFO webdriver: DATA { using: 'class name', value: 'android.widget.TextView' }
+2026-12-02T19:16:21.433Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000135',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000135'
+  }
+]
+2026-12-02T19:16:21.435Z INFO webdriver: COMMAND getElementText("00000000-0000-0009-ffff-ffff00000135")
+2026-12-02T19:16:21.435Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000135/text
+2026-12-02T19:16:21.443Z INFO webdriver: RESULT 1
+2026-12-02T19:16:21.445Z INFO webdriver: COMMAND findElements("accessibility id", "cart badge")
+2026-12-02T19:16:21.445Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:21.445Z INFO webdriver: DATA { using: 'accessibility id', value: 'cart badge' }
+2026-12-02T19:16:21.461Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000133',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000133'
+  }
+]
+2026-12-02T19:16:21.463Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff00000133")
+2026-12-02T19:16:21.463Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/displayed
+2026-12-02T19:16:21.471Z INFO webdriver: RESULT true
+2026-12-02T19:16:21.471Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff00000133")
+2026-12-02T19:16:21.471Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000133/click
+2026-12-02T19:16:21.536Z INFO webdriver: RESULT null
+2026-12-02T19:16:21.536Z INFO webdriver: COMMAND findElements("accessibility id", "Proceed To Checkout button")
+2026-12-02T19:16:21.537Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:21.537Z INFO webdriver: DATA { using: 'accessibility id', value: 'Proceed To Checkout button' }
+2026-12-02T19:16:21.673Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000015a',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000015a'
+  }
+]
+2026-12-02T19:16:21.678Z INFO webdriver: COMMAND findElements("accessibility id", "Proceed To Checkout button")
+2026-12-02T19:16:21.678Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:21.678Z INFO webdriver: DATA { using: 'accessibility id', value: 'Proceed To Checkout button' }
+2026-12-02T19:16:22.169Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000015a',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000015a'
+  }
+]
+2026-12-02T19:16:22.171Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff0000015a")
+2026-12-02T19:16:22.171Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000015a/click
+2026-12-02T19:16:22.231Z INFO webdriver: RESULT null
+2026-12-02T19:16:22.232Z INFO webdriver: COMMAND findElements("accessibility id", "Username input field")
+2026-12-02T19:16:22.232Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:22.232Z INFO webdriver: DATA { using: 'accessibility id', value: 'Username input field' }
+2026-12-02T19:16:23.053Z INFO webdriver: RESULT []
+2026-12-02T19:16:23.057Z INFO webdriver: COMMAND findElements("accessibility id", "Username input field")
+2026-12-02T19:16:23.058Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:23.058Z INFO webdriver: DATA { using: 'accessibility id', value: 'Username input field' }
+2026-12-02T19:16:23.531Z INFO webdriver: RESULT []
+2026-12-02T19:16:23.531Z INFO webdriver: COMMAND findElements("accessibility id", "Full Name* input field")
+2026-12-02T19:16:23.531Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:23.531Z INFO webdriver: DATA { using: 'accessibility id', value: 'Full Name* input field' }
+2026-12-02T19:16:23.554Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000016c',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000016c'
+  }
+]
+2026-12-02T19:16:23.558Z INFO webdriver: COMMAND isElementDisplayed("00000000-0000-0009-ffff-ffff0000016c")
+2026-12-02T19:16:23.558Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000016c/displayed
+2026-12-02T19:16:23.569Z INFO webdriver: RESULT true
+2026-12-02T19:16:23.570Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff0000016c")
+2026-12-02T19:16:23.570Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000016c/clear
+2026-12-02T19:16:23.581Z INFO webdriver: RESULT null
+2026-12-02T19:16:23.582Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff0000016c", "Alice Smith")
+2026-12-02T19:16:23.582Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000016c/value
+2026-12-02T19:16:23.582Z INFO webdriver: DATA { text: 'Alice Smith' }
+2026-12-02T19:16:24.714Z INFO webdriver: RESULT null
+2026-12-02T19:16:24.715Z INFO webdriver: COMMAND findElements("accessibility id", "Address Line 1* input field")
+2026-12-02T19:16:24.715Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:24.715Z INFO webdriver: DATA { using: 'accessibility id', value: 'Address Line 1* input field' }
+2026-12-02T19:16:25.226Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000016f',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000016f'
+  }
+]
+2026-12-02T19:16:25.227Z INFO webdriver: COMMAND findElements("accessibility id", "Address Line 1* input field")
+2026-12-02T19:16:25.228Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:25.228Z INFO webdriver: DATA { using: 'accessibility id', value: 'Address Line 1* input field' }
+2026-12-02T19:16:25.245Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000016f',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000016f'
+  }
+]
+2026-12-02T19:16:25.247Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff0000016f")
+2026-12-02T19:16:25.247Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000016f/clear
+2026-12-02T19:16:25.266Z INFO webdriver: RESULT null
+2026-12-02T19:16:25.267Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff0000016f", "123 Main Street")
+2026-12-02T19:16:25.267Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000016f/value
+2026-12-02T19:16:25.267Z INFO webdriver: DATA { text: '123 Main Street' }
+2026-12-02T19:16:26.268Z INFO webdriver: RESULT null
+2026-12-02T19:16:26.268Z INFO webdriver: COMMAND findElements("accessibility id", "City* input field")
+2026-12-02T19:16:26.269Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:26.269Z INFO webdriver: DATA { using: 'accessibility id', value: 'City* input field' }
+2026-12-02T19:16:26.776Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000175',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000175'
+  }
+]
+2026-12-02T19:16:26.779Z INFO webdriver: COMMAND findElements("accessibility id", "City* input field")
+2026-12-02T19:16:26.779Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:26.779Z INFO webdriver: DATA { using: 'accessibility id', value: 'City* input field' }
+2026-12-02T19:16:26.795Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000175',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000175'
+  }
+]
+2026-12-02T19:16:26.796Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff00000175")
+2026-12-02T19:16:26.797Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000175/clear
+2026-12-02T19:16:26.820Z INFO webdriver: RESULT null
+2026-12-02T19:16:26.821Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff00000175", "Metropolis")
+2026-12-02T19:16:26.821Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000175/value
+2026-12-02T19:16:26.821Z INFO webdriver: DATA { text: 'Metropolis' }
+2026-12-02T19:16:27.820Z INFO webdriver: RESULT null
+2026-12-02T19:16:27.820Z INFO webdriver: COMMAND findElements("accessibility id", "Zip Code* input field")
+2026-12-02T19:16:27.820Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:27.820Z INFO webdriver: DATA { using: 'accessibility id', value: 'Zip Code* input field' }
+2026-12-02T19:16:27.901Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000017b',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000017b'
+  }
+]
+2026-12-02T19:16:27.902Z INFO webdriver: COMMAND findElements("accessibility id", "Zip Code* input field")
+2026-12-02T19:16:27.903Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:27.903Z INFO webdriver: DATA { using: 'accessibility id', value: 'Zip Code* input field' }
+2026-12-02T19:16:28.337Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000017b',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000017b'
+  }
+]
+2026-12-02T19:16:28.339Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff0000017b")
+2026-12-02T19:16:28.339Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000017b/clear
+2026-12-02T19:16:28.351Z INFO webdriver: RESULT null
+2026-12-02T19:16:28.351Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff0000017b", "90210")
+2026-12-02T19:16:28.351Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000017b/value
+2026-12-02T19:16:28.351Z INFO webdriver: DATA { text: '90210' }
+2026-12-02T19:16:28.873Z INFO webdriver: RESULT null
+2026-12-02T19:16:28.874Z INFO webdriver: COMMAND findElements("accessibility id", "Country* input field")
+2026-12-02T19:16:28.874Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:28.874Z INFO webdriver: DATA { using: 'accessibility id', value: 'Country* input field' }
+2026-12-02T19:16:29.377Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000017e',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000017e'
+  }
+]
+2026-12-02T19:16:29.378Z INFO webdriver: COMMAND findElements("accessibility id", "Country* input field")
+2026-12-02T19:16:29.378Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:29.379Z INFO webdriver: DATA { using: 'accessibility id', value: 'Country* input field' }
+2026-12-02T19:16:29.394Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff0000017e',
+    ELEMENT: '00000000-0000-0009-ffff-ffff0000017e'
+  }
+]
+2026-12-02T19:16:29.395Z INFO webdriver: COMMAND elementClear("00000000-0000-0009-ffff-ffff0000017e")
+2026-12-02T19:16:29.395Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000017e/clear
+2026-12-02T19:16:29.405Z INFO webdriver: RESULT null
+2026-12-02T19:16:29.405Z INFO webdriver: COMMAND elementSendKeys("00000000-0000-0009-ffff-ffff0000017e", "United States")
+2026-12-02T19:16:29.405Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff0000017e/value
+2026-12-02T19:16:29.405Z INFO webdriver: DATA { text: 'United States' }
+2026-12-02T19:16:30.412Z INFO webdriver: RESULT null
+2026-12-02T19:16:30.412Z INFO webdriver: COMMAND isKeyboardShown()
+2026-12-02T19:16:30.412Z INFO webdriver: [GET] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/appium/device/is_keyboard_shown
+2026-12-02T19:16:30.552Z INFO webdriver: RESULT false
+2026-12-02T19:16:30.553Z INFO webdriver: COMMAND findElements("accessibility id", "To Payment button")
+2026-12-02T19:16:30.553Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:30.553Z INFO webdriver: DATA { using: 'accessibility id', value: 'To Payment button' }
+2026-12-02T19:16:30.920Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000181',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000181'
+  }
+]
+2026-12-02T19:16:30.922Z INFO webdriver: COMMAND findElements("accessibility id", "To Payment button")
+2026-12-02T19:16:30.922Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:30.922Z INFO webdriver: DATA { using: 'accessibility id', value: 'To Payment button' }
+2026-12-02T19:16:30.938Z INFO webdriver: RESULT [
+  {
+    'element-6066-11e4-a52e-4f735466cecf': '00000000-0000-0009-ffff-ffff00000181',
+    ELEMENT: '00000000-0000-0009-ffff-ffff00000181'
+  }
+]
+2026-12-02T19:16:30.940Z INFO webdriver: COMMAND elementClick("00000000-0000-0009-ffff-ffff00000181")
+2026-12-02T19:16:30.940Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/element/00000000-0000-0009-ffff-ffff00000181/click
+2026-12-02T19:16:31.003Z INFO webdriver: RESULT null
+2026-12-02T19:16:31.004Z INFO webdriver: COMMAND findElements("accessibility id", "Card Number* input field")
+2026-12-02T19:16:31.004Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:31.004Z INFO webdriver: DATA { using: 'accessibility id', value: 'Card Number* input field' }
+2026-12-02T19:16:31.028Z INFO webdriver: RESULT []
+2026-12-02T19:16:31.034Z INFO webdriver: COMMAND findElements("accessibility id", "Card Number* input field")
+2026-12-02T19:16:31.034Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:31.034Z INFO webdriver: DATA { using: 'accessibility id', value: 'Card Number* input field' }
+2026-12-02T19:16:31.059Z INFO webdriver: RESULT []
+2026-12-02T19:16:31.059Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:31.059Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:31.059Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:31.080Z INFO webdriver: RESULT []
+2026-12-02T19:16:31.083Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:31.083Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:31.083Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:31.116Z INFO webdriver: RESULT []
+2026-12-02T19:16:31.185Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:31.186Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:31.186Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.441Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.443Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.443Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.443Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.457Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.459Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.459Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.459Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.471Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.473Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.473Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.473Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.489Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.492Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.493Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.493Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.505Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.508Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.509Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.509Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.521Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.524Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.524Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.524Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.538Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.541Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.541Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.541Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.554Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.556Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.557Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.557Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.570Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.573Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.573Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.573Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.585Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.587Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.587Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.587Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.600Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.603Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.603Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.603Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.633Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.635Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.635Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.635Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.649Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.652Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.652Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.652Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.667Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.670Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.670Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.670Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.684Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.688Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.688Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.688Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:32.700Z INFO webdriver: RESULT []
+2026-12-02T19:16:32.785Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:32.785Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:32.785Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.096Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.101Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.102Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.102Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.134Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.137Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.137Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.137Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.151Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.154Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.155Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.155Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.171Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.183Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.199Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.283Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.299Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.382Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.382Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.382Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.398Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.484Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.500Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.584Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.598Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.698Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.783Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.783Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.783Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.797Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.883Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.884Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.898Z INFO webdriver: RESULT []
+2026-12-02T19:16:33.983Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:33.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:33.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:33.998Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.084Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.084Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.084Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.098Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.184Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.198Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.282Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.282Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.283Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.298Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.383Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.383Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.383Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.399Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.483Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.499Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.583Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.599Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.699Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.783Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.783Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.783Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.798Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.883Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.883Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:34.899Z INFO webdriver: RESULT []
+2026-12-02T19:16:34.984Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:34.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:34.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.001Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.084Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.084Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.084Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.101Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.184Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.199Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.284Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.303Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.382Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.382Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.383Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.400Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.484Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.500Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.583Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.600Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.698Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.784Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.784Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.784Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.798Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.883Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.884Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.898Z INFO webdriver: RESULT []
+2026-12-02T19:16:35.984Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:35.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:35.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:35.998Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.082Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.082Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.082Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.098Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.184Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.198Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.284Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.297Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.383Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.383Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.383Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.397Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.483Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.483Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.483Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.499Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.584Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.599Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.700Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.782Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.783Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.783Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.800Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.882Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.882Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.883Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:36.897Z INFO webdriver: RESULT []
+2026-12-02T19:16:36.984Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:36.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:36.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.002Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.084Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.084Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.084Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.101Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.184Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.199Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.284Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.299Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.384Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.384Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.384Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.399Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.482Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.483Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.483Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.498Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.584Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.597Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.683Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.683Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.698Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.784Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.784Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.784Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.799Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.883Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.883Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.883Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.900Z INFO webdriver: RESULT []
+2026-12-02T19:16:37.984Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:37.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:37.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:37.998Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.082Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.082Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.082Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.097Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.183Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.197Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.284Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.299Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.383Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.384Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.384Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.398Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.484Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.498Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.584Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.602Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.699Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.782Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.782Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.783Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.797Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.884Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.884Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.899Z INFO webdriver: RESULT []
+2026-12-02T19:16:38.984Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:38.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:38.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:38.999Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.082Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.082Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.082Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.097Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.183Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.200Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.283Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.300Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.384Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.384Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.384Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.398Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.484Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.498Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.584Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.598Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.698Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.784Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.784Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.784Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.798Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.883Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.884Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.901Z INFO webdriver: RESULT []
+2026-12-02T19:16:39.982Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:39.982Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:39.982Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:39.998Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.084Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.084Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.084Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.099Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.184Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.184Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.184Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.197Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.283Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.284Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.284Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.298Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.382Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.382Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.383Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.397Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.484Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.484Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.484Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.501Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.583Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.584Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.584Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.598Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.684Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.684Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.684Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.699Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.783Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.784Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.784Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.802Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.884Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.884Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.884Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.898Z INFO webdriver: RESULT []
+2026-12-02T19:16:40.983Z INFO webdriver: COMMAND findElements("accessibility id", "Place Order button")
+2026-12-02T19:16:40.984Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:40.984Z INFO webdriver: DATA { using: 'accessibility id', value: 'Place Order button' }
+2026-12-02T19:16:40.998Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.083Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Place Order").clickable(true)")
+2026-12-02T19:16:41.084Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.084Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Place Order").clickable(true)'
+}
+2026-12-02T19:16:41.100Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.101Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Place Order").clickable(true)")
+2026-12-02T19:16:41.102Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.102Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Place Order").clickable(true)'
+}
+2026-12-02T19:16:41.115Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.116Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.116Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.116Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.131Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.146Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.232Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.246Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.347Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.433Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.448Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.531Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.531Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.531Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.546Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.631Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.631Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.632Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.646Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.756Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.849Z INFO webdriver: RESULT []
+2026-12-02T19:16:41.932Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:41.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:41.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:41.949Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.049Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.132Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.132Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.232Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.232Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.247Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.332Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.353Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.432Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.448Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.533Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.554Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.633Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.633Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.633Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.650Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.749Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.849Z INFO webdriver: RESULT []
+2026-12-02T19:16:42.931Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:42.931Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:42.931Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:42.947Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.047Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.132Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.132Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.233Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.247Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.347Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.432Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.448Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.533Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.548Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.633Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.633Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.633Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.647Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.731Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.731Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.731Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.745Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.846Z INFO webdriver: RESULT []
+2026-12-02T19:16:43.933Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:43.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:43.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:43.948Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.047Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.133Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.151Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.232Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.247Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.348Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.432Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.446Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.532Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.546Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.632Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.633Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.633Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.647Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.746Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.832Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.832Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.847Z INFO webdriver: RESULT []
+2026-12-02T19:16:44.933Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:44.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:44.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:44.946Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.048Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.131Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.131Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.131Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.148Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.233Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.248Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.331Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.331Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.332Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.346Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.432Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.432Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.432Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.448Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.531Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.531Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.531Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.546Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.632Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.632Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.632Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.649Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.748Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.850Z INFO webdriver: RESULT []
+2026-12-02T19:16:45.933Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:45.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:45.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:45.948Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.032Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.032Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.032Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.047Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.133Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.148Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.232Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.247Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.331Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.331Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.331Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.347Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.431Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.431Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.431Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.447Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.533Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.547Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.633Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.633Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.633Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.647Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.746Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.831Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.831Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.831Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.845Z INFO webdriver: RESULT []
+2026-12-02T19:16:46.931Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:46.931Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:46.931Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:46.945Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.049Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.131Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.132Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.132Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.231Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.231Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.231Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.248Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.348Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.433Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.450Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.532Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.532Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.532Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.547Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.632Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.632Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.632Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.646Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.751Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.848Z INFO webdriver: RESULT []
+2026-12-02T19:16:47.933Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:47.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:47.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:47.949Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.033Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.047Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.232Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.232Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.232Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.248Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.332Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.347Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.432Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.449Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.533Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.547Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.632Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.632Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.632Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.646Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.733Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.748Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.865Z INFO webdriver: RESULT []
+2026-12-02T19:16:48.932Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:48.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:48.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:48.947Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.032Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.032Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.048Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.148Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.233Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.249Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.347Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.433Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.446Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.532Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.547Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.633Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.633Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.633Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.647Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.732Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.747Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.847Z INFO webdriver: RESULT []
+2026-12-02T19:16:49.933Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:49.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:49.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:49.946Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.032Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.032Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.032Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.050Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.133Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.233Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.233Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.233Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.248Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.333Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.333Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.333Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.349Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.433Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.433Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.433Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.448Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.533Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.533Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.533Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.548Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.632Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.632Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.632Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.648Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.732Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.733Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.733Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.747Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.833Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.833Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.833Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.848Z INFO webdriver: RESULT []
+2026-12-02T19:16:50.932Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:50.933Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:50.933Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:50.949Z INFO webdriver: RESULT []
+2026-12-02T19:16:51.032Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:51.033Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:51.033Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:51.049Z INFO webdriver: RESULT []
+2026-12-02T19:16:51.132Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Thank you")")
+2026-12-02T19:16:51.132Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:51.132Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Thank you")'
+}
+2026-12-02T19:16:51.133Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Complete")")
+2026-12-02T19:16:51.133Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:51.133Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Complete")'
+}
+2026-12-02T19:16:51.147Z INFO webdriver: RESULT []
+2026-12-02T19:16:51.157Z INFO webdriver: RESULT []
+2026-12-02T19:16:51.158Z INFO webdriver: COMMAND findElements("-android uiautomator", "new UiSelector().textContains("Complete")")
+2026-12-02T19:16:51.158Z INFO webdriver: [POST] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904/elements
+2026-12-02T19:16:51.158Z INFO webdriver: DATA {
+  using: '-android uiautomator',
+  value: 'new UiSelector().textContains("Complete")'
+}
+2026-12-02T19:16:51.172Z INFO webdriver: RESULT []
+[INFO] Ending Appium session...
+2026-12-02T19:16:51.174Z INFO webdriver: COMMAND deleteSession()
+2026-12-02T19:16:51.174Z INFO webdriver: [DELETE] http://127.0.0.1:4723/session/5450ffc7-02b6-4e6f-adb9-a1cf08521904
+2026-12-02T19:16:51.455Z INFO webdriver: RESULT null
